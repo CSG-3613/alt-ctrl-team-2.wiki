@@ -7,4 +7,4 @@ _Come one, come all to our backyard BBQ! Cook the food as fast as  you can; no m
 
 Reference Images and Inspirations:
 ![image](https://github.com/CSG-3613/alt-ctrl-team-2/assets/122479874/dde9cc16-4b40-4d71-9c7c-8d03aa2e171b)
-_going for a tone similar to that of Bloons Tower Defense_
+_going for a look and tone similar to that of Bloons Tower Defense_
